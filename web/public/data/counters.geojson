@@ -13,9 +13,9 @@
    "properties": {
     "id": "100027946",
     "name": "Route Nord",
-    "avg_daily_bikes": 357,
-    "n_days": 351,
-    "last_date": "2026-11-22",
+    "avg_daily_bikes": 359,
+    "n_days": 344,
+    "last_date": "2026-11-29",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -32,9 +32,9 @@
    "properties": {
     "id": "100027947",
     "name": "Route Süd",
-    "avg_daily_bikes": 216,
-    "n_days": 350,
-    "last_date": "2026-11-22",
+    "avg_daily_bikes": 218,
+    "n_days": 343,
+    "last_date": "2026-11-29",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -51,9 +51,9 @@
    "properties": {
     "id": "100064303",
     "name": "Neckarbogen",
-    "avg_daily_bikes": 1049,
-    "n_days": 314,
-    "last_date": "2026-11-22",
+    "avg_daily_bikes": 1056,
+    "n_days": 307,
+    "last_date": "2026-11-29",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -72,7 +72,7 @@
     "name": "Heilbronner Straße",
     "avg_daily_bikes": 150,
     "n_days": 312,
-    "last_date": "2026-11-22",
+    "last_date": "2026-11-29",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -89,9 +89,9 @@
    "properties": {
     "id": "300066615",
     "name": "3 Neckarsulmer str.",
-    "avg_daily_bikes": 333,
+    "avg_daily_bikes": 334,
     "n_days": 216,
-    "last_date": "2026-11-22",
+    "last_date": "2026-11-29",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -108,9 +108,9 @@
    "properties": {
     "id": "300066622",
     "name": "4 Klingenberger Steg - Nordheim",
-    "avg_daily_bikes": 825,
+    "avg_daily_bikes": 826,
     "n_days": 215,
-    "last_date": "2026-11-22",
+    "last_date": "2026-11-29",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -127,9 +127,9 @@
    "properties": {
     "id": "300066668",
     "name": "5 Im Haselter",
-    "avg_daily_bikes": 242,
+    "avg_daily_bikes": 243,
     "n_days": 215,
-    "last_date": "2026-11-22",
+    "last_date": "2026-11-29",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -146,9 +146,9 @@
    "properties": {
     "id": "300066823",
     "name": "Neckarufer",
-    "avg_daily_bikes": 2122,
-    "n_days": 351,
-    "last_date": "2026-11-22",
+    "avg_daily_bikes": 2144,
+    "n_days": 344,
+    "last_date": "2026-11-29",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -184,9 +184,9 @@
    "properties": {
     "id": "300069828",
     "name": "1 Wilhelm-Leuschner-Straße (CITIX AI) - Hardware - Fuß- und Radverkehr",
-    "avg_daily_bikes": 1745,
+    "avg_daily_bikes": 1747,
     "n_days": 168,
-    "last_date": "2026-11-22",
+    "last_date": "2026-11-29",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -203,9 +203,9 @@
    "properties": {
     "id": "300069829",
     "name": "2 Bismarckstraße - Nur Radverkehr",
-    "avg_daily_bikes": 611,
+    "avg_daily_bikes": 613,
     "n_days": 215,
-    "last_date": "2026-11-22",
+    "last_date": "2026-11-29",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }

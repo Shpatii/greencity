@@ -32,7 +32,7 @@ endobj
 endobj
 6 0 obj
 <<
-/Author (SafeLane HN) /CreationDate (D:20261123145330+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261123145330+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (SafeLane HN) /CreationDate (D:20261130154220+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261130154220+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (\(unspecified\)) /Title (SafeLane HN - Cycling safety priority list Heilbronn) /Trapped /False
 >>
 endobj
@@ -43,7 +43,7 @@ endobj
 endobj
 8 0 obj
 <<
-/Length 11971
+/Length 11966
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -58,14 +58,14 @@ q
 1 0 0 1 57.02362 745.8661 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Generated 2026-11-23) Tj T* ET
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Generated 2026-11-30) Tj T* ET
 Q
 Q
 q
 1 0 0 1 57.02362 713.8661 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 16.5 Tm /F1 9.5 Tf 13 TL (Data: ATRAI senseBox:bike, Heilbronn. Data generated 2026-11-23. 7,120 street segments with measurements,) Tj T* (5,562 with enough data to rank, 695 with recorded overtakes.) Tj T* ET
+BT 1 0 0 1 0 16.5 Tm /F1 9.5 Tf 13 TL (Data: ATRAI senseBox:bike, Heilbronn. Data generated 2026-11-30. 7,160 street segments with measurements,) Tj T* (5,606 with enough data to rank, 713 with recorded overtakes.) Tj T* ET
 Q
 Q
 q
@@ -118,7 +118,7 @@ q
 BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Service road off Weipertstra\337e) Tj T* ET
 Q
 Q
-BT 1 0 0 1 182.5265 303 Tm (57.3) Tj T* ET
+BT 1 0 0 1 182.5265 303 Tm (58.5) Tj T* ET
 BT 1 0 0 1 232.9395 303 Tm (503) Tj T* ET
 BT 1 0 0 1 266.9524 303 Tm (97% of 62) Tj T* ET
 q
@@ -133,17 +133,17 @@ q
 1 0 0 1 40.01575 285 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Wilhelmstra\337e) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Br\374ckenstra\337e) Tj T* ET
 Q
 Q
-BT 1 0 0 1 182.5265 287 Tm (50.4) Tj T* ET
-BT 1 0 0 1 232.9395 287 Tm (406) Tj T* ET
-BT 1 0 0 1 266.9524 287 Tm (62% of 29) Tj T* ET
+BT 1 0 0 1 182.5265 287 Tm (51.1) Tj T* ET
+BT 1 0 0 1 232.9395 287 Tm (606) Tj T* ET
+BT 1 0 0 1 266.9524 287 Tm (92% of 26) Tj T* ET
 q
 1 0 0 1 314.9764 285 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (60.0 close-overtake danger points per 100 m) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (92% of 26 overtakes were closer than 150 cm) Tj T* ET
 Q
 Q
 BT 1 0 0 1 6 271 Tm (4) Tj T* ET
@@ -151,17 +151,17 @@ q
 1 0 0 1 40.01575 269 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Br\374ckenstra\337e) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Wilhelmstra\337e) Tj T* ET
 Q
 Q
-BT 1 0 0 1 182.5265 271 Tm (50.1) Tj T* ET
-BT 1 0 0 1 232.9395 271 Tm (594) Tj T* ET
-BT 1 0 0 1 266.9524 271 Tm (92% of 26) Tj T* ET
+BT 1 0 0 1 182.5265 271 Tm (50.4) Tj T* ET
+BT 1 0 0 1 232.9395 271 Tm (406) Tj T* ET
+BT 1 0 0 1 266.9524 271 Tm (62% of 29) Tj T* ET
 q
 1 0 0 1 314.9764 269 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (92% of 26 overtakes were closer than 150 cm) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (60.0 close-overtake danger points per 100 m) Tj T* ET
 Q
 Q
 BT 1 0 0 1 6 255 Tm (5) Tj T* ET
@@ -172,7 +172,7 @@ q
 BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Weipertstra\337e) Tj T* ET
 Q
 Q
-BT 1 0 0 1 182.5265 255 Tm (47.1) Tj T* ET
+BT 1 0 0 1 182.5265 255 Tm (47.7) Tj T* ET
 BT 1 0 0 1 232.9395 255 Tm (378) Tj T* ET
 BT 1 0 0 1 262.5044 255 Tm (100% of 21) Tj T* ET
 q
@@ -187,17 +187,17 @@ q
 1 0 0 1 40.01575 237 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Salzstra\337e) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Service road off Wilhelmstra\337e) Tj T* ET
 Q
 Q
-BT 1 0 0 1 182.5265 239 Tm (43.3) Tj T* ET
-BT 1 0 0 1 226.2675 239 Tm (1,467) Tj T* ET
-BT 1 0 0 1 266.9524 239 Tm (91% of 35) Tj T* ET
+BT 1 0 0 1 182.5265 239 Tm (43.7) Tj T* ET
+BT 1 0 0 1 237.3875 239 Tm (77) Tj T* ET
+BT 1 0 0 1 266.9524 239 Tm (46% of 26) Tj T* ET
 q
 1 0 0 1 314.9764 237 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (91% of 35 overtakes were closer than 150 cm) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (36.0 close-overtake danger points per 100 m) Tj T* ET
 Q
 Q
 BT 1 0 0 1 6 223 Tm (7) Tj T* ET
@@ -205,17 +205,17 @@ q
 1 0 0 1 40.01575 221 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Haller Stra\337e) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Salzstra\337e) Tj T* ET
 Q
 Q
-BT 1 0 0 1 182.5265 223 Tm (42.8) Tj T* ET
-BT 1 0 0 1 237.3875 223 Tm (57) Tj T* ET
-BT 1 0 0 1 262.5044 223 Tm (100% of 23) Tj T* ET
+BT 1 0 0 1 182.5265 223 Tm (43.5) Tj T* ET
+BT 1 0 0 1 226.2675 223 Tm (1,467) Tj T* ET
+BT 1 0 0 1 266.9524 223 Tm (91% of 35) Tj T* ET
 q
 1 0 0 1 314.9764 221 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (100% of 23 overtakes were closer than 150 cm) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (91% of 35 overtakes were closer than 150 cm) Tj T* ET
 Q
 Q
 BT 1 0 0 1 6 207 Tm (8) Tj T* ET
@@ -223,17 +223,17 @@ q
 1 0 0 1 40.01575 205 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Service road off Wilhelmstra\337e) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Haller Stra\337e) Tj T* ET
 Q
 Q
-BT 1 0 0 1 182.5265 207 Tm (42.7) Tj T* ET
-BT 1 0 0 1 237.3875 207 Tm (77) Tj T* ET
-BT 1 0 0 1 266.9524 207 Tm (46% of 26) Tj T* ET
+BT 1 0 0 1 182.5265 207 Tm (43.2) Tj T* ET
+BT 1 0 0 1 237.3875 207 Tm (57) Tj T* ET
+BT 1 0 0 1 262.5044 207 Tm (100% of 23) Tj T* ET
 q
 1 0 0 1 314.9764 205 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (36.0 close-overtake danger points per 100 m) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (100% of 23 overtakes were closer than 150 cm) Tj T* ET
 Q
 Q
 BT 1 0 0 1 6 191 Tm (9) Tj T* ET
@@ -244,7 +244,7 @@ q
 BT 1 0 0 1 0 12 Tm /F1 8 Tf 10 TL (Service road off) Tj T* (Max-Planck-Stra\337e) Tj T* ET
 Q
 Q
-BT 1 0 0 1 182.5265 191 Tm (41.6) Tj T* ET
+BT 1 0 0 1 182.5265 191 Tm (42.3) Tj T* ET
 BT 1 0 0 1 232.9395 191 Tm (213) Tj T* ET
 BT 1 0 0 1 266.9524 191 Tm (88% of 24) Tj T* ET
 q
@@ -259,17 +259,17 @@ q
 1 0 0 1 40.01575 163 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Rampachertal) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Spemannstra\337e) Tj T* ET
 Q
 Q
-BT 1 0 0 1 182.5265 165 Tm (40.0) Tj T* ET
-BT 1 0 0 1 237.3875 165 Tm (26) Tj T* ET
-BT 1 0 0 1 262.5044 165 Tm (100% of 26) Tj T* ET
+BT 1 0 0 1 182.5265 165 Tm (41.8) Tj T* ET
+BT 1 0 0 1 226.2675 165 Tm (2,621) Tj T* ET
+BT 1 0 0 1 266.9524 165 Tm (29% of 78) Tj T* ET
 q
 1 0 0 1 314.9764 163 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (100% of 26 overtakes were closer than 150 cm) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (38.9 close-overtake danger points per 100 m) Tj T* ET
 Q
 Q
 BT 1 0 0 1 6 149 Tm (11) Tj T* ET
@@ -277,17 +277,17 @@ q
 1 0 0 1 40.01575 147 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Spemannstra\337e) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Rampachertal) Tj T* ET
 Q
 Q
-BT 1 0 0 1 182.5265 149 Tm (39.8) Tj T* ET
-BT 1 0 0 1 226.2675 149 Tm (2,455) Tj T* ET
-BT 1 0 0 1 266.9524 149 Tm (33% of 70) Tj T* ET
+BT 1 0 0 1 182.5265 149 Tm (40.5) Tj T* ET
+BT 1 0 0 1 237.3875 149 Tm (26) Tj T* ET
+BT 1 0 0 1 262.5044 149 Tm (100% of 26) Tj T* ET
 q
 1 0 0 1 314.9764 147 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (35.7 close-overtake danger points per 100 m) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (100% of 26 overtakes were closer than 150 cm) Tj T* ET
 Q
 Q
 BT 1 0 0 1 6 133 Tm (12) Tj T* ET
@@ -295,17 +295,17 @@ q
 1 0 0 1 40.01575 131 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Path along Weidenb\344umle) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (B\366llinger Stra\337e) Tj T* ET
 Q
 Q
-BT 1 0 0 1 182.5265 133 Tm (37.4) Tj T* ET
-BT 1 0 0 1 232.9395 133 Tm (144) Tj T* ET
-BT 1 0 0 1 262.5044 133 Tm (100% of 20) Tj T* ET
+BT 1 0 0 1 182.5265 133 Tm (38.3) Tj T* ET
+BT 1 0 0 1 232.9395 133 Tm (107) Tj T* ET
+BT 1 0 0 1 266.9524 133 Tm (91% of 23) Tj T* ET
 q
 1 0 0 1 314.9764 131 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (100% of 20 overtakes were closer than 150 cm) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (91% of 23 overtakes were closer than 150 cm) Tj T* ET
 Q
 Q
 BT 1 0 0 1 6 117 Tm (13) Tj T* ET
@@ -316,7 +316,7 @@ q
 BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Horkheimer Stra\337e) Tj T* ET
 Q
 Q
-BT 1 0 0 1 182.5265 117 Tm (37.0) Tj T* ET
+BT 1 0 0 1 182.5265 117 Tm (37.7) Tj T* ET
 BT 1 0 0 1 237.3875 117 Tm (70) Tj T* ET
 BT 1 0 0 1 266.9524 117 Tm (70% of 23) Tj T* ET
 q
@@ -334,7 +334,7 @@ q
 BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Schmollerstra\337e) Tj T* ET
 Q
 Q
-BT 1 0 0 1 182.5265 101 Tm (36.8) Tj T* ET
+BT 1 0 0 1 182.5265 101 Tm (37.5) Tj T* ET
 BT 1 0 0 1 237.3875 101 Tm (27) Tj T* ET
 BT 1 0 0 1 266.9524 101 Tm (88% of 24) Tj T* ET
 q
@@ -349,17 +349,17 @@ q
 1 0 0 1 40.01575 83 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Biberacher Stra\337e) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Path along Weidenb\344umle) Tj T* ET
 Q
 Q
-BT 1 0 0 1 182.5265 85 Tm (35.6) Tj T* ET
-BT 1 0 0 1 232.9395 85 Tm (617) Tj T* ET
-BT 1 0 0 1 266.9524 85 Tm (76% of 21) Tj T* ET
+BT 1 0 0 1 182.5265 85 Tm (37.4) Tj T* ET
+BT 1 0 0 1 232.9395 85 Tm (144) Tj T* ET
+BT 1 0 0 1 262.5044 85 Tm (100% of 20) Tj T* ET
 q
 1 0 0 1 314.9764 83 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (76% of 21 overtakes were closer than 150 cm) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (100% of 20 overtakes were closer than 150 cm) Tj T* ET
 Q
 Q
 BT 1 0 0 1 6 69 Tm (16) Tj T* ET
@@ -367,17 +367,17 @@ q
 1 0 0 1 40.01575 67 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Stuttgarter Stra\337e) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Spemannstra\337e) Tj T* ET
 Q
 Q
-BT 1 0 0 1 182.5265 69 Tm (35.6) Tj T* ET
-BT 1 0 0 1 237.3875 69 Tm (66) Tj T* ET
-BT 1 0 0 1 262.5044 69 Tm (100% of 20) Tj T* ET
+BT 1 0 0 1 182.5265 69 Tm (36.2) Tj T* ET
+BT 1 0 0 1 232.9395 69 Tm (354) Tj T* ET
+BT 1 0 0 1 266.9524 69 Tm (54% of 63) Tj T* ET
 q
 1 0 0 1 314.9764 67 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (100% of 20 overtakes were closer than 150 cm) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (24.6 close-overtake danger points per 100 m) Tj T* ET
 Q
 Q
 BT 1 0 0 1 6 53 Tm (17) Tj T* ET
@@ -385,17 +385,17 @@ q
 1 0 0 1 40.01575 51 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Urbanstra\337e) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Biberacher Stra\337e) Tj T* ET
 Q
 Q
-BT 1 0 0 1 182.5265 53 Tm (35.0) Tj T* ET
-BT 1 0 0 1 232.9395 53 Tm (132) Tj T* ET
-BT 1 0 0 1 266.9524 53 Tm (90% of 20) Tj T* ET
+BT 1 0 0 1 182.5265 53 Tm (36.0) Tj T* ET
+BT 1 0 0 1 232.9395 53 Tm (617) Tj T* ET
+BT 1 0 0 1 266.9524 53 Tm (76% of 21) Tj T* ET
 q
 1 0 0 1 314.9764 51 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (90% of 20 overtakes were closer than 150 cm) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (76% of 21 overtakes were closer than 150 cm) Tj T* ET
 Q
 Q
 BT 1 0 0 1 6 37 Tm (18) Tj T* ET
@@ -403,17 +403,17 @@ q
 1 0 0 1 40.01575 35 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Sch\344fergasse) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Stuttgarter Stra\337e) Tj T* ET
 Q
 Q
-BT 1 0 0 1 182.5265 37 Tm (34.2) Tj T* ET
-BT 1 0 0 1 237.3875 37 Tm (23) Tj T* ET
-BT 1 0 0 1 262.5044 37 Tm (100% of 22) Tj T* ET
+BT 1 0 0 1 182.5265 37 Tm (35.9) Tj T* ET
+BT 1 0 0 1 237.3875 37 Tm (66) Tj T* ET
+BT 1 0 0 1 262.5044 37 Tm (100% of 20) Tj T* ET
 q
 1 0 0 1 314.9764 35 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (100% of 22 overtakes were closer than 150 cm) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (100% of 20 overtakes were closer than 150 cm) Tj T* ET
 Q
 Q
 BT 1 0 0 1 6 21 Tm (19) Tj T* ET
@@ -421,17 +421,17 @@ q
 1 0 0 1 40.01575 19 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Charlottenstra\337e) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Urbanstra\337e) Tj T* ET
 Q
 Q
-BT 1 0 0 1 182.5265 21 Tm (34.0) Tj T* ET
-BT 1 0 0 1 232.9395 21 Tm (445) Tj T* ET
-BT 1 0 0 1 266.9524 21 Tm (65% of 46) Tj T* ET
+BT 1 0 0 1 182.5265 21 Tm (35.5) Tj T* ET
+BT 1 0 0 1 232.9395 21 Tm (132) Tj T* ET
+BT 1 0 0 1 266.9524 21 Tm (90% of 20) Tj T* ET
 q
 1 0 0 1 314.9764 19 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (22.2 close-overtake danger points per 100 m) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (90% of 20 overtakes were closer than 150 cm) Tj T* ET
 Q
 Q
 BT 1 0 0 1 6 5 Tm (20) Tj T* ET
@@ -439,17 +439,17 @@ q
 1 0 0 1 40.01575 3 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Max-von-Laue-Stra\337e) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (Sch\344fergasse) Tj T* ET
 Q
 Q
-BT 1 0 0 1 182.5265 5 Tm (33.5) Tj T* ET
-BT 1 0 0 1 232.9395 5 Tm (677) Tj T* ET
-BT 1 0 0 1 262.5044 5 Tm (100% of 20) Tj T* ET
+BT 1 0 0 1 182.5265 5 Tm (34.7) Tj T* ET
+BT 1 0 0 1 237.3875 5 Tm (23) Tj T* ET
+BT 1 0 0 1 262.5044 5 Tm (100% of 22) Tj T* ET
 q
 1 0 0 1 314.9764 3 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (100% of 20 overtakes were closer than 150 cm) Tj T* ET
+BT 1 0 0 1 0 2 Tm /F1 8 Tf 10 TL (100% of 22 overtakes were closer than 150 cm) Tj T* ET
 Q
 Q
 q
@@ -588,7 +588,7 @@ xref
 trailer
 <<
 /ID 
-[<822e14bea69186d60723d98b2bafb838><822e14bea69186d60723d98b2bafb838>]
+[<b09f548100785b938633ecc65c5ca5e9><b09f548100785b938633ecc65c5ca5e9>]
 % ReportLab generated PDF document -- digest (opensource)
 
 /Info 6 0 R
@@ -596,5 +596,5 @@ trailer
 /Size 9
 >>
 startxref
-12991
+12986
 %%EOF

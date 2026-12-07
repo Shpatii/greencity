@@ -1,46 +1,46 @@
 {
-  "generated_at": "2026-11-30T16:42:18+01:00",
+  "generated_at": "2026-12-07T16:40:49+01:00",
   "n_base_edges": 34243,
   "n_twins_merged": 16192,
   "match": {
     "overtaking": {
-      "features": 1609,
-      "matched": 1609,
+      "features": 1633,
+      "matched": 1633,
       "share": 1.0
     },
     "roughness": {
-      "features": 10348,
-      "matched": 10348,
+      "features": 10411,
+      "matched": 10411,
       "share": 1.0
     },
     "traffic_flow": {
-      "features": 7736,
-      "matched": 7736,
+      "features": 7773,
+      "matched": 7773,
       "share": 1.0
     },
     "speed": {
-      "features": 7990,
-      "matched": 7990,
+      "features": 8026,
+      "matched": 8026,
       "share": 1.0
     },
     "danger": {
-      "features": 9046,
-      "matched": 6208,
-      "share": 0.6863
+      "features": 9475,
+      "matched": 6292,
+      "share": 0.6641
     },
     "danger_pm": {
-      "features": 187213,
-      "matched": 123960,
-      "share": 0.6621
+      "features": 187687,
+      "matched": 124426,
+      "share": 0.6629
     }
   },
   "osm": {
-    "segments": 7160,
-    "by_id": 7145,
+    "segments": 7191,
+    "by_id": 7176,
     "by_distance": 14,
     "unmatched": 1,
     "infra_class": {
-      "none": 6464,
+      "none": 6495,
       "shared": 77,
       "shared_bus": 19,
       "painted_lane": 372,
@@ -50,37 +50,37 @@
   },
   "car_free_dropped": {
     "overtaking": {
-      "lines": 400,
-      "overtakes": 1801
+      "lines": 405,
+      "overtakes": 1820
     },
     "danger": {
-      "points": 1743
+      "points": 1756
     }
   },
   "passes_counted": 33,
   "passes_excluded": {
-    "few_overtakes": 629,
-    "car_free": 1209,
+    "few_overtakes": 635,
+    "car_free": 1210,
     "stationary": 99,
-    "short": 127
+    "short": 134
   },
-  "n_segments": 7160,
+  "n_segments": 7191,
   "n_points": {
-    "median": 17.0,
-    "ge_1": 7160,
-    "ge_5": 5606,
-    "ge_10": 4532,
-    "ge_30": 2669
+    "median": 17,
+    "ge_1": 7191,
+    "ge_5": 5654,
+    "ge_10": 4570,
+    "ge_30": 2700
   },
-  "n_with_overtakes": 713,
-  "danger_p95": 48.028,
-  "city_share_below_150": 0.7748,
-  "n_eligible": 5606,
+  "n_with_overtakes": 726,
+  "danger_p95": 50.364,
+  "city_share_below_150": 0.7746,
+  "n_eligible": 5654,
   "score": {
     "max": 67.8,
-    "median": 8.4,
+    "median": 8.3,
     "bands": {
-      "0-20": 5565,
+      "0-20": 5613,
       "20-40": 30,
       "40-60": 10,
       "60-80": 1,
@@ -90,13 +90,13 @@
   "top10": [
     "seg_014376",
     "seg_027866",
-    "seg_019379",
     "seg_026491",
+    "seg_019379",
     "seg_027865",
-    "seg_009789",
     "seg_000150",
+    "seg_009789",
     "seg_000433",
-    "seg_006040",
-    "seg_001731"
+    "seg_001731",
+    "seg_006040"
   ]
 }

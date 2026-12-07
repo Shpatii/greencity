@@ -1,14 +1,14 @@
 {
   "version": "1.2",
   "source": "atrai",
-  "generated_at": "2026-11-30T16:42:18+01:00",
+  "generated_at": "2026-12-07T16:40:49+01:00",
   "city": "heilbronn",
-  "n_segments": 7160,
-  "n_eligible": 5606,
+  "n_segments": 7191,
+  "n_eligible": 5654,
   "min_points": 5,
   "confidence_n": 30,
-  "danger_p95": 48.028,
-  "city_share_below_150": 0.7748,
+  "danger_p95": 50.364,
+  "city_share_below_150": 0.7746,
   "safety_prior_k": 10,
   "danger_min_length_m": 50,
   "severity_weights": [
@@ -37,12 +37,12 @@
     "flow": 0.1
   },
   "bbox": [
-    9.14681,
-    49.11257,
-    9.25743,
-    49.19683
+    9.14693,
+    49.11224,
+    9.25744,
+    49.19724
   ],
   "osm_fetched_at": "2026-11-23T14:52:06Z",
   "attribution": "\u00a9 OpenStreetMap contributors, ODbL",
-  "city_pass_severity": 0.4263
+  "city_pass_severity": 0.4265
 }

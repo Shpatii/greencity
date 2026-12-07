@@ -13,9 +13,9 @@
    "properties": {
     "id": "100027946",
     "name": "Route Nord",
-    "avg_daily_bikes": 359,
-    "n_days": 344,
-    "last_date": "2026-11-29",
+    "avg_daily_bikes": 352,
+    "n_days": 365,
+    "last_date": "2026-12-06",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -32,9 +32,9 @@
    "properties": {
     "id": "100027947",
     "name": "Route Süd",
-    "avg_daily_bikes": 218,
-    "n_days": 343,
-    "last_date": "2026-11-29",
+    "avg_daily_bikes": 217,
+    "n_days": 364,
+    "last_date": "2026-12-06",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -51,9 +51,9 @@
    "properties": {
     "id": "100064303",
     "name": "Neckarbogen",
-    "avg_daily_bikes": 1056,
-    "n_days": 307,
-    "last_date": "2026-11-29",
+    "avg_daily_bikes": 1038,
+    "n_days": 328,
+    "last_date": "2026-12-06",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -70,9 +70,9 @@
    "properties": {
     "id": "300062158",
     "name": "Heilbronner Straße",
-    "avg_daily_bikes": 150,
-    "n_days": 312,
-    "last_date": "2026-11-29",
+    "avg_daily_bikes": 145,
+    "n_days": 340,
+    "last_date": "2026-12-06",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -89,9 +89,9 @@
    "properties": {
     "id": "300066615",
     "name": "3 Neckarsulmer str.",
-    "avg_daily_bikes": 334,
-    "n_days": 216,
-    "last_date": "2026-11-29",
+    "avg_daily_bikes": 317,
+    "n_days": 244,
+    "last_date": "2026-12-06",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -108,9 +108,9 @@
    "properties": {
     "id": "300066622",
     "name": "4 Klingenberger Steg - Nordheim",
-    "avg_daily_bikes": 826,
-    "n_days": 215,
-    "last_date": "2026-11-29",
+    "avg_daily_bikes": 762,
+    "n_days": 243,
+    "last_date": "2026-12-06",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -127,9 +127,9 @@
    "properties": {
     "id": "300066668",
     "name": "5 Im Haselter",
-    "avg_daily_bikes": 243,
-    "n_days": 215,
-    "last_date": "2026-11-29",
+    "avg_daily_bikes": 225,
+    "n_days": 243,
+    "last_date": "2026-12-06",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -146,9 +146,9 @@
    "properties": {
     "id": "300066823",
     "name": "Neckarufer",
-    "avg_daily_bikes": 2144,
-    "n_days": 344,
-    "last_date": "2026-11-29",
+    "avg_daily_bikes": 2112,
+    "n_days": 365,
+    "last_date": "2026-12-06",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -165,9 +165,9 @@
    "properties": {
     "id": "300069029",
     "name": "RK 8 - Sulmstraße",
-    "avg_daily_bikes": 295,
-    "n_days": 109,
-    "last_date": "2026-11-01",
+    "avg_daily_bikes": 293,
+    "n_days": 110,
+    "last_date": "2026-11-02",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -184,9 +184,9 @@
    "properties": {
     "id": "300069828",
     "name": "1 Wilhelm-Leuschner-Straße (CITIX AI) - Hardware - Fuß- und Radverkehr",
-    "avg_daily_bikes": 1747,
-    "n_days": 168,
-    "last_date": "2026-11-29",
+    "avg_daily_bikes": 1607,
+    "n_days": 196,
+    "last_date": "2026-12-06",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -203,9 +203,9 @@
    "properties": {
     "id": "300069829",
     "name": "2 Bismarckstraße - Nur Radverkehr",
-    "avg_daily_bikes": 613,
-    "n_days": 215,
-    "last_date": "2026-11-29",
+    "avg_daily_bikes": 592,
+    "n_days": 243,
+    "last_date": "2026-12-06",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }

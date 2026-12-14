@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T16:40:49+01:00",
+  "generated_at": "2026-12-14T22:08:32+01:00",
   "n_base_edges": 34243,
   "n_twins_merged": 16192,
   "match": {
@@ -36,33 +36,33 @@
   },
   "osm": {
     "segments": 7191,
-    "by_id": 7176,
-    "by_distance": 14,
-    "unmatched": 1,
+    "by_id": 7170,
+    "by_distance": 16,
+    "unmatched": 5,
     "infra_class": {
-      "none": 6495,
-      "shared": 77,
+      "none": 6486,
+      "shared": 52,
       "shared_bus": 19,
-      "painted_lane": 372,
-      "bike_street": 114,
+      "painted_lane": 397,
+      "bike_street": 119,
       "separated": 113
     }
   },
   "car_free_dropped": {
     "overtaking": {
       "lines": 405,
-      "overtakes": 1820
+      "overtakes": 1807
     },
     "danger": {
-      "points": 1756
+      "points": 1747
     }
   },
   "passes_counted": 33,
   "passes_excluded": {
-    "few_overtakes": 635,
+    "few_overtakes": 636,
     "car_free": 1210,
     "stationary": 99,
-    "short": 134
+    "short": 133
   },
   "n_segments": 7191,
   "n_points": {
@@ -74,7 +74,7 @@
   },
   "n_with_overtakes": 726,
   "danger_p95": 50.364,
-  "city_share_below_150": 0.7746,
+  "city_share_below_150": 0.7751,
   "n_eligible": 5654,
   "score": {
     "max": 67.8,

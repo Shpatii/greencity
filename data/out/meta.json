@@ -1,7 +1,7 @@
 {
   "version": "1.2",
   "source": "atrai",
-  "generated_at": "2026-12-14T22:08:32+01:00",
+  "generated_at": "2026-12-21T12:59:38+01:00",
   "city": "heilbronn",
   "n_segments": 7191,
   "n_eligible": 5654,
@@ -42,7 +42,7 @@
     9.25744,
     49.19724
   ],
-  "osm_fetched_at": "2026-12-14T21:07:09Z",
+  "osm_fetched_at": "2026-12-21T11:58:02Z",
   "attribution": "\u00a9 OpenStreetMap contributors, ODbL",
   "city_pass_severity": 0.4265
 }

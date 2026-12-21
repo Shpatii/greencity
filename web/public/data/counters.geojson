@@ -14,8 +14,8 @@
     "id": "100027946",
     "name": "Route Nord",
     "avg_daily_bikes": 350,
-    "n_days": 365,
-    "last_date": "2026-12-13",
+    "n_days": 363,
+    "last_date": "2026-12-20",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -32,9 +32,9 @@
    "properties": {
     "id": "100027947",
     "name": "Route Süd",
-    "avg_daily_bikes": 216,
-    "n_days": 364,
-    "last_date": "2026-12-13",
+    "avg_daily_bikes": 217,
+    "n_days": 362,
+    "last_date": "2026-12-20",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -51,9 +51,9 @@
    "properties": {
     "id": "100064303",
     "name": "Neckarbogen",
-    "avg_daily_bikes": 1031,
-    "n_days": 328,
-    "last_date": "2026-12-13",
+    "avg_daily_bikes": 1036,
+    "n_days": 326,
+    "last_date": "2026-12-20",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -71,8 +71,8 @@
     "id": "300062158",
     "name": "Heilbronner Straße",
     "avg_daily_bikes": 139,
-    "n_days": 365,
-    "last_date": "2026-12-13",
+    "n_days": 363,
+    "last_date": "2026-12-20",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -89,9 +89,9 @@
    "properties": {
     "id": "300066615",
     "name": "3 Neckarsulmer str.",
-    "avg_daily_bikes": 312,
-    "n_days": 251,
-    "last_date": "2026-12-13",
+    "avg_daily_bikes": 310,
+    "n_days": 256,
+    "last_date": "2026-12-20",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -108,9 +108,9 @@
    "properties": {
     "id": "300066622",
     "name": "4 Klingenberger Steg - Nordheim",
-    "avg_daily_bikes": 745,
-    "n_days": 250,
-    "last_date": "2026-12-13",
+    "avg_daily_bikes": 736,
+    "n_days": 255,
+    "last_date": "2026-12-20",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -127,9 +127,9 @@
    "properties": {
     "id": "300066668",
     "name": "5 Im Haselter",
-    "avg_daily_bikes": 220,
-    "n_days": 250,
-    "last_date": "2026-12-13",
+    "avg_daily_bikes": 218,
+    "n_days": 255,
+    "last_date": "2026-12-20",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -146,9 +146,9 @@
    "properties": {
     "id": "300066823",
     "name": "Neckarufer",
-    "avg_daily_bikes": 2106,
-    "n_days": 365,
-    "last_date": "2026-12-13",
+    "avg_daily_bikes": 2114,
+    "n_days": 363,
+    "last_date": "2026-12-20",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -184,9 +184,9 @@
    "properties": {
     "id": "300069828",
     "name": "1 Wilhelm-Leuschner-Straße (CITIX AI) - Hardware - Fuß- und Radverkehr",
-    "avg_daily_bikes": 1570,
-    "n_days": 203,
-    "last_date": "2026-12-13",
+    "avg_daily_bikes": 1553,
+    "n_days": 208,
+    "last_date": "2026-12-20",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
@@ -203,9 +203,9 @@
    "properties": {
     "id": "300069829",
     "name": "2 Bismarckstraße - Nur Radverkehr",
-    "avg_daily_bikes": 585,
-    "n_days": 250,
-    "last_date": "2026-12-13",
+    "avg_daily_bikes": 584,
+    "n_days": 255,
+    "last_date": "2026-12-20",
     "source": "MobiData BW, Eco-Counter Fahrradzählstellen (eco-counter-fahrradzahler)",
     "licence": "Datenlizenz Deutschland – Namensnennung – Version 2.0"
    }
